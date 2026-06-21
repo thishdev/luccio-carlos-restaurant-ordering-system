@@ -1,0 +1,5 @@
+services:
+  restaurant:
+    build: .
+    stdin_open: true
+    tty: true
